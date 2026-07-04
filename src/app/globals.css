@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f8f7f2;
+  color: #17211b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    linear-gradient(180deg, rgba(223, 245, 232, 0.7), rgba(248, 247, 242, 0) 320px),
+    #f8f7f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.phone-shell {
+  border: 10px solid #17211b;
+  border-radius: 34px;
+  box-shadow: 0 24px 70px rgba(23, 33, 27, 0.22);
+}
+
+.focus-ring:focus-visible {
+  outline: 3px solid rgba(239, 111, 97, 0.45);
+  outline-offset: 2px;
+}
